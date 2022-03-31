@@ -4,5 +4,5 @@ All the helpful links are below:
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Meet the Team](https://github.com/Brisklemonade/svelteui/wiki/) | Documents related to team structure               |
-| [Something](https://github.com/Brisklemonade/svelteui/wiki/) | Documents related to team structure               |
+| [Meet the Team](https://github.com/Brisklemonade/svelteui/wiki/Meet-The-Team) | Information related to the core team |
+| [Suggestions](https://github.com/Brisklemonade/svelteui/wiki/Suggestions) | Suggestions provided by the community    |
