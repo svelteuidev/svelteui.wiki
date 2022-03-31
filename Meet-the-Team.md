@@ -1,4 +1,4 @@
-# Svelteui Core Maintainers
+Svelteui Core Maintainers:
 
 **Total Team Size**: 1
 
