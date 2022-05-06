@@ -1,8 +1,5 @@
-This is the wiki for the SvelteUI project, hopefully will be replaced by Github discussions.
+# Welcome
 
-All the helpful links are below:
+Welcome to the SvelteUI Wiki. These pages are mainly for people who want to help SvelteUI through reporting bugs, suggesting new features, developing extensions, commenting on new ideas, or submitting pull requests.
 
-| Topic                                                 | Description                                                  |
-| ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Meet the Team](https://github.com/Brisklemonade/svelteui/wiki/Meet-The-Team) | Information related to the core team |
-| [Suggestions](https://github.com/Brisklemonade/svelteui/wiki/Suggestions) | Suggestions provided by the community    |
+Please refer to the sidebar (on the right) for details on a Roadmap, and Documentation.
