@@ -96,13 +96,13 @@ Legend of annotations:
 ## SvelteUI Utilities
 
 ### Utilities
-- [ ] os - detect a user's os.
-- [ ] rafFn - call function on every `requestAnimationFrame`, with controls of pausing and resuming.
-- [ ] hash - generate a random hash with a specified prefix.
+- [x] os - detect a user's os.
+- [x] rafFn - call function on every `requestAnimationFrame`, with controls of pausing and resuming.
+- [x] hash - generate a random hash with a specified prefix.
 - [ ] uuid - :runner: generate a random id with validation
 
 ### Internals
-- [ ] Utilize type guards
+- [ ] Utilize type guards everywhere
 
 <a href="#top">back to top</a>
 <hr />
@@ -110,8 +110,8 @@ Legend of annotations:
 ## SvelteUI Motion
 
 ### Transitions
-- [ ] Typewriter - displays text with a typed effect
-- [ ] Flipboard - displays text with a glitch like effect
+- [x] Typewriter - displays text with a typed effect
+- [x] Flipboard - displays text with a glitch like effect
 
 ### Animations
 - [ ] Animation Component with predefined animations
