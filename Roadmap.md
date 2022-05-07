@@ -100,6 +100,7 @@ Legend of annotations:
 - [x] rafFn - call function on every `requestAnimationFrame`, with controls of pausing and resuming.
 - [x] hash - generate a random hash with a specified prefix.
 - [ ] uuid - :runner: generate a random id with validation
+- [ ] regex - generate common regexs'
 
 ### Internals
 - [ ] Utilize type guards everywhere
